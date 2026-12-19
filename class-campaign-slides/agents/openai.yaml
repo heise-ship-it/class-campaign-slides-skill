@@ -1,0 +1,13 @@
+interface:
+  display_name: 红金反差风班委竞选PPT
+  short_description: 复用红金正式版式与幽默人物反差，生成班委竞选及校园汇报PPT
+  default_prompt: 使用 $class-campaign-slides 为我制作一份红金反差风的班委竞选PPT。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
